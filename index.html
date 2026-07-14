@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IT Asset Handover Document</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="container" id="document-root">
+    <h2 style="text-align: center; margin-bottom: 20px;">IT Asset Handover Document</h2>
+
+    <div class="form-row">
+      <label for="responsible">Responsible Person:</label>
+      <input type="text" id="responsible" placeholder="Enter name" />
+    </div>
+    <div class="form-row">
+      <label for="epf">EPF No:</label>
+      <input type="number" id="epf" placeholder="Enter EPF number" />
+    </div>
+    <div class="form-row">
+      <label for="division">Division:</label>
+      <select id="division" style="cursor: pointer;">
+        <option value="">Select division</option>
+        <option>Admin</option>
+        <option>Automation & SAP</option>
+        <option>Cutting</option>
+        <option>Development</option>
+        <option>Fabric Sourcing</option>
+        <option>FG</option>
+        <option>Finance</option>
+        <option>HR</option>
+        <option>IE</option>
+        <option>IT</option>
+        <option>Lab</option>
+        <option>Maintenance</option>
+        <option>Mechanical</option>
+        <option>Operations</option>
+        <option>Planning</option>
+        <option>Production</option>
+        <option>Project</option>
+        <option>Quality</option>
+        <option>Stores</option>
+        <option>Technical</option>
+      </select>
+      <span id="divisionText" class="print-value"></span>
+    </div>
+    <div class="form-row">
+      <label for="handoverDate">Device Handover Date:</label>
+      <input type="date" id="handoverDate" />
+    </div>
+
+    <div class="table-actions">
+      <button type="button" id="addRow">Add Row</button>
+      <button type="button" id="clearRows">Clear Rows</button>
+      <button type="button" id="deleteRow">Delete Row</button>
+      <button type="button" id="printBtn">Print / Save as PDF</button>
+      <button type="button" id="downloadPdf">Download PDF</button>
+    </div>
+
+    <div id="print-area">
+      <table id="assetsTable">
+        <thead>
+          <tr>
+            <th>Device</th>
+            <th>Model Name</th>
+            <th>Model No</th>
+            <th>Serial No</th>
+            <th>Item Count</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- rows inserted here -->
+        </tbody>
+      </table>
+
+      <p class="note">Checked all the devices when handed over and I will take responsibility for all equipment listed above.</p>
+
+      <p class="confirm">Responsible Person Confirm</p>
+      <div class="signature-block">
+        <div>
+          <label>Name:</label>
+          <p class="signature-line">.....................................</p>
+        </div>&nbsp;
+        <div>
+          <label>Date:</label>
+          <p class="signature-line">.....................................</p>
+        </div>&nbsp;
+        <div>
+          <label>Signature:</label>
+          <p class="signature-line">.....................................</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
